@@ -1,0 +1,35 @@
+body{
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkorange;
+}
+h1{
+    color: rgb(65, 19, 247);
+}
+a{
+    font-family: 'Times New Roman', Times, serif;
+}
+a:hover{
+    color: rgb(238, 84, 23);
+    text-decoration: none;
+}
+ul>li{
+    font-weight:bold;
+    list-style:none;
+}
+ul li:hover{
+    color: cornflowerblue;
+    }
+    ul li:nth-child(4){
+        color: rgba(31, 158, 26, 0.438);
+    }
+    a::after{
+        content:"🚀";
+    }
+    ul li::before{
+        content:"➡️";
+    }
+    p::first-letter{
+        font-size: 150%;
+        color: rgb(241, 201, 22);
+    }
